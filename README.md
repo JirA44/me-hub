@@ -3,6 +3,22 @@
 ![Go](https://img.shields.io/badge/go-1.23-blue.svg)
 ![issues](https://img.shields.io/github/issues/openmetaearth/me-hub)
 
+## Présentation en français
+
+ME Hub est présenté comme la couche de règlement du protocole ME. Le README explique comment installer et exécuter un nœud complet Go, puis gérer des pools de liquidité et des flux d’incitations.
+
+### À quoi ça sert, et pourquoi ?
+
+Un nœud permet de participer au fonctionnement du réseau et d’interagir avec ses composants documentés. L’exécution locale aide à tester l’infrastructure et à comprendre les opérations du protocole.
+
+### Exemples
+
+- Installer et initialiser le nœud selon le guide.
+- Démarrer un réseau de test ou un nœud selon les prérequis documentés.
+- Étudier les étapes de création de pools et d’incitations avant toute opération avec des actifs.
+
+Les opérations financières dépendent du protocole, du réseau et des contrats actifs. Vérifier l’état du projet, les risques et les paramètres avant toute transaction.
+
 ## Overview
 
 Welcome to the ME Hub, the **Settlement Layer of the ME protocol**.
